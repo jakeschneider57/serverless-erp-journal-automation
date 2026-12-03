@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Fictional sample data. Voids are positive and already netted out of Sales. -->
+<DailySales>
+  <Location code="S01" name="Main Street">
+    <Sales>1200.00</Sales>
+    <Merchandise>45.50</Merchandise>
+    <Coupons>20.00</Coupons>
+    <Discounts>15.25</Discounts>
+    <Upcharges>30.00</Upcharges>
+    <EnviroFee>12.75</EnviroFee>
+    <Tax>77.40</Tax>
+    <Voids>54.45</Voids>
+    <Pieces>310</Pieces>
+    <Tendered>1330.40</Tendered>
+  </Location>
+  <Location code="R10" name="Route 10 - TUE">
+    <Sales>640.00</Sales>
+    <Discounts>10.00</Discounts>
+    <Upcharges>8.00</Upcharges>
+    <EnviroFee>6.40</EnviroFee>
+    <Tax>39.26</Tax>
+    <Pieces>150</Pieces>
+    <Tendered>683.66</Tendered>
+  </Location>
+  <Location code="S99" name="New Location">
+    <Sales>100.00</Sales>
+    <Tax>6.00</Tax>
+    <Tendered>106.00</Tendered>
+  </Location>
+</DailySales>
